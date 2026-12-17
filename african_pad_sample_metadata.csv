@@ -1,0 +1,37 @@
+id_person,gender,age,ethnos,attack_number,attack_name,video,background,camera_position,view,paper,attributes,light,capture_device,demo_device
+75,female,22,Africans,1,People without attacks,196,Dark gray photo background,On the left,Close,N/A,Wig No. 1.2 + Hood No. 6.3,N/A,iPhone 14,N/A
+75,female,22,Africans,2.2,"2D mask, photo from real video without attributes, attributes are added later, on the table, the lower boundary of the camera is limited by the photo, cropped along the contour",220,Dark gray photo background,Straight,Very close,Matte,Wig No. 1.2,N/A,Samsung Galaxy A53,N/A
+75,female,22,Africans,3.1,"2D mask on the table wrapped around a cylinder, real background",336,Wall wallpaper,Straight,Close,Matte,Glasses No. 2.2,N/A,iPhone 14,N/A
+75,female,22,Africans,3.2,"2D mask on a person, eyes not cut out, photo from real video without attributes, attributes are added later, cropped along the contour, real background",369,Wall wallpaper,Straight,Very close,Matte,Scarf No. 5.2,N/A,Samsung Galaxy A53,N/A
+75,female,22,Africans,4.1,"2D mask worn by a real person, real background, attributes on the photo",440,Wall wallpaper,Straight,Close,Glossy,Without attributes,Warm,Samsung Galaxy A53,N/A
+75,female,22,Africans,5.2,"2D mask on a stand, real background, attributes printed on the photo",504,Dark gray photo background,Straight,Very close,Matte,Wig No. 1.7 + Hat No. 4.2,N/A,Samsung Galaxy A53,N/A
+75,female,22,Africans,6.1,"2D mask on a real person, real background, eyes cut out, without attributes",537,Brick wall,Straight,Close,Matte,Without attributes,Cold,Samsung Galaxy A53,N/A
+75,female,22,Africans,6.2,"2D mask on a stand, attributes printed on the photo (printed background)",568,Wall wallpaper,Straight,Very close,Matte,Wig No. 1.7 + Hat No. 4.2,N/A,Samsung Galaxy A53,N/A
+75,female,22,Africans,7.1,"2D mask on a real person, real background, eyes cut out, with attributes",603,Dark gray photo background,Straight,Close,Matte,Glasses No. 2.2,Warm,Samsung Galaxy A53,N/A
+75,female,22,Africans,7.2,"2D mask on a stand, attributes printed on the photo (printed background) (second device)",616,Wall wallpaper,Straight,Very close,Matte,Wig No. 1.7,N/A,OPPO A18,N/A
+75,female,22,Africans,8.1,2D mask with voluminous face parts on a printed background,671,Wall wallpaper,Straight,Very close,Glossy,Glasses No. 2.2,N/A,iPhone 14,N/A
+75,female,22,Africans,9.1,Replay of the person's video on a monitor,766,N/A,Straight,Close,N/A,Wig No. 1.7 + Scarf No. 5.2,N/A,iPhone 14,"Monitor 27"" Acer"
+75,female,22,Africans,10.1,Replay of the person's video on a phone,808,Red fabric,Straight,Close,N/A,Wig No. 1.7 + Glasses No. 2.2 + Hat No. 4.2,N/A,Samsung Galaxy A53,iPhone 14
+75,female,22,Africans,11.1,Replay of the person's video on a tablet,908,Red fabric,Straight,Close,N/A,Wig No. 1.2,N/A,iPhone 14,Samsung Galaxy Tab S9
+75,female,22,Africans,12.1,Replay of the person's video on a laptop,944,N/A,Straight,Close,N/A,Wig No. 1.7,N/A,Samsung Galaxy A53,ASUS Vivobook Go 15
+234S,male,41,Africans,1,People without attacks,87,Yellow fabric,From below,Close,N/A,Wig No. 1.4 + Glasses No. 2.1 + Beard No. 3.1,N/A,iPhone 14,N/A
+234S,male,41,Africans,2.2,"2D mask, photo from real video without attributes, attributes are added later, on the table, the lower boundary of the camera is limited by the photo, cropped along the contour",266,Blue fabric,Straight,Very close,Matte,Wig No. 1.10 + Beard No. 3.2,N/A,iPhone 14,N/A
+234S,male,41,Africans,3.1,"2D mask on the table wrapped around a cylinder, real background",322,Black photo background,Straight,Close,Matte,Without attributes,Cold,OPPO A18,N/A
+234S,male,41,Africans,3.2,"2D mask on a person, eyes not cut out, photo from real video without attributes, attributes are added later, cropped along the contour, real background",351,Yellow fabric,Straight,Very close,Matte,Wig No. 1.10,N/A,iPhone 14,N/A
+234S,male,41,Africans,4.1,"2D mask worn by a real person, real background, attributes on the photo",481,Brick wall,Straight,Close,Matte,Glasses No. 2.1,N/A,OPPO A18,N/A
+234S,male,41,Africans,5.2,"2D mask on a stand, real background, attributes printed on the photo",519,Yellow fabric,Straight,Very close,Matte,Wig No. 1.4 + Glasses No. 2.1 + Hat No. 4.5,N/A,iPhone 14,N/A
+234S,male,41,Africans,6.1,"2D mask on a real person, real background, eyes cut out, without attributes",544,Yellow fabric,Straight,Close,Matte,Without attributes,Warm,OPPO A18,N/A
+234S,male,41,Africans,6.2,"2D mask on a stand, attributes printed on the photo (printed background)",571,Yellow fabric,Straight,Very close,Glossy,Wig No. 1.4 + Beard No. 3.2,N/A,iPhone 14,N/A
+234S,male,41,Africans,7.1,"2D mask on a real person, real background, eyes cut out, with attributes",593,Yellow fabric,Straight,Close,Glossy,Glasses No. 2.1,Cold,OPPO A18,N/A
+234S,male,41,Africans,7.2,"2D mask on a stand, attributes printed on the photo (printed background) (second device)",624,Yellow fabric,Straight,Very close,Matte,Beard No. 3.2,N/A,OPPO A18,N/A
+234S,male,41,Africans,8.1,2D mask with voluminous face parts on a printed background,691,Yellow fabric,Straight,Very close,Matte,Without attributes,Warm,OPPO A18,N/A
+234S,male,41,Africans,9.1,Replay of the person's video on a monitor,715,N/A,Straight,Very close,N/A,Wig No. 1.4 + Glasses No. 2.1,N/A,iPhone 14,"Samsung U32J590UQI 31.5"""
+234S,male,41,Africans,10.1,Replay of the person's video on a phone,785,Red fabric,Straight,Very close,N/A,Wig No. 1.4,N/A,iPhone 14,OPPO A18
+234S,male,41,Africans,11.1,Replay of the person's video on a tablet,926,Red fabric,Straight,Close,N/A,Wig No. 1.4 + Beard No. 3.2,N/A,OPPO A18,"Apple iPad 10.2"""
+234S,male,41,Africans,12.1,Replay of the person's video on a laptop,951,N/A,Straight,Very close,N/A,Beard No. 3.2,N/A,iPhone 14,Frbby V16 Pro
+234S,male,41,Africans,8.2,Silicone mask,1069,Yellow fabric,From below,Close,N/A,Glasses No. 2.1 + Beard No. 3.2,N/A,iPhone 14,N/A
+234S,male,41,Africans,8.2,Silicone mask,1080,Yellow fabric,Above,Close,N/A,Wig No. 1.4 + Glasses No. 2.1 + Beard No. 3.1,N/A,iPhone 14,N/A
+234S,male,41,Africans,8.2,Silicone mask,1086,Yellow fabric,Above,Close,N/A,Wig No. 1.4 + Glasses No. 2.1 + Hat No. 4.5,N/A,iPhone 14,N/A
+234S,male,41,Africans,9.2,Silicone mask (second device),1149,Yellow fabric,Above,Close,N/A,Wig No. 1.4 + Hat No. 4.5,N/A,OPPO A18,N/A
+234S,male,41,Africans,9.2,Silicone mask (second device),1178,Yellow fabric,At eye level,Close,N/A,Wig No. 1.4 + Glasses No. 2.1 + Beard No. 3.1,N/A,OPPO A18,N/A
+234S,male,41,Africans,9.2,Silicone mask (second device),1200,Yellow fabric,Above,Close,N/A,Wig No. 1.10 + Glasses No. 2.1 + Hat No. 4.5,N/A,OPPO A18,N/A
